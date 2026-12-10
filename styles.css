@@ -4,3 +4,5 @@
 .award-codex summary{cursor:pointer;padding:8px 0;color:#d9bc79}.award-codex summary::marker{color:#d9bc79}
 
 .knowledge-codex summary{cursor:pointer;color:#d9bc79;padding:8px 0}.knowledge-codex summary strong{font-size:1.15em}.knowledge-codex summary small{display:block;margin:6px 0 0 18px}.knowledge-codex article summary strong{display:block;margin:6px 0 0 18px}
+
+.current-standing{color:#e5ca8d;font-weight:700}
